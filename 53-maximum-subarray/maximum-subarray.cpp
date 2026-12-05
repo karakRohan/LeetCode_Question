@@ -5,7 +5,7 @@ public:
         for(auto num : nums){
             sum +=num;
             maxi=max(maxi,sum);
-            if(sum<0) sum = 0;
+            if(sum<0)sum = 0;
         }
         return maxi;
     }
