@@ -15,14 +15,7 @@ public:
                 }
             }
         }    
-
-        for(auto &i :row)
-        {
-            for(int j=0;j<m;j++)matrix[i][j]=0;
-        }
-        for(auto &j :col)
-        {
-            for(int i=0;i<n;i++) matrix[i][j]=0;
-        }
+        for(auto &i :row)for(int j=0;j<m;j++)matrix[i][j]=0;
+        for(auto &j :col)for(int i=0;i<n;i++) matrix[i][j]=0;
     }
 };
